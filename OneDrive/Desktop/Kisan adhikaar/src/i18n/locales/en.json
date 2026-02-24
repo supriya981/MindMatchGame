@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Home",
+    "schemes": "Schemes",
+    "complaints": "Complaints",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Know Your Rights. Secure Your Future.",
+    "subtitle": "Empowering rural India with access to justice, information, and government support.",
+    "cta_schemes": "Explore Schemes",
+    "cta_complaint": "Register Complaint"
+  },
+  "schemes": {
+    "title": "Government Schemes for You",
+    "msp": "Minimum Support Price (MSP)",
+    "msp_desc": "Ensuring fair returns for your hard-earned produce across essential crops.",
+    "fasal_bima": "PM Fasal Bima Yojana",
+    "fasal_bima_desc": "Comprehensive insurance coverage against crop failure due to natural calamities.",
+    "kisan": "PM-KISAN",
+    "kisan_desc": "Direct income support of ₹6,000 per year to small and marginal farmer families.",
+    "learn_more": "Learn More"
+  },
+  "complaint": {
+    "title": "Register a Complaint",
+    "subtitle": "Submit your grievances and we will help you resolve them.",
+    "fields": {
+      "title": "Complaint Title",
+      "description": "Description",
+      "category": "Category",
+      "image": "Upload Image (Optional)"
+    },
+    "categories": {
+      "msp": "MSP",
+      "insurance": "Insurance",
+      "subsidy": "Subsidy",
+      "legal": "Legal"
+    },
+    "submit": "Submit Complaint",
+    "success": "Complaint registered successfully!"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}",
+    "my_complaints": "My Complaints",
+    "status": "Status",
+    "edit_profile": "Edit Profile",
+    "no_complaints": "No complaints found."
+  }
+}
